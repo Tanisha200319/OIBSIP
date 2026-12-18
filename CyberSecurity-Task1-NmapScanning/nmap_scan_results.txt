@@ -1,1 +1,71 @@
+OASIS INFOBYTE – SECURITY ANALYST INTERNSHIP
 
+TASK 1: BASIC NETWORK SCANNING WITH NMAP
+
+1. Objective
+
+To identify open ports, running services and operating system information on a local virtual machine using Nmap and analyse the security findings.
+
+2. Lab Environment
+
+- Date: 18 December 2026
+- Operating System: Kali Linux
+- Virtualization Platform: VirtualBox
+- Target: Localhost (127.0.0.1)
+- Nmap Version: 7.98
+- Testing Scope: Own local virtual machine
+
+3. Installation Verification
+
+Nmap was already installed on Kali Linux. The installed version was successfully verified as 7.98.
+
+4. Basic Network Scan Results
+
+- Host Status: Up
+- Total TCP Ports Scanned: 1000
+- Open Ports: 0
+- Closed Ports: 1000
+- Scan Duration: 0.03 seconds
+
+Observation: No open ports were detected among the scanned TCP ports.
+
+5. Service Version Scan Results
+
+- Host Status: Up
+- Open Ports: 0
+- Closed Ports: 1000
+- Services Detected: None
+- Scan Duration: 0.32 seconds
+
+Observation: No service versions could be identified because no open ports were detected.
+
+6. Operating System Detection Results
+
+- Host Status: Up
+- OS Detection: Inconclusive
+- Network Distance: 0 hops
+- Scan Duration: 1.51 seconds
+
+Observation: Nmap could not identify the exact operating system because multiple OS fingerprints matched the target.
+
+7. Security Analysis
+
+No open ports were detected within the scanned TCP port set. This indicates limited observed network service exposure within the tested scope.
+
+However, closed ports alone do not guarantee complete system security. Other ports, protocols and system vulnerabilities were not assessed.
+
+8. Security Recommendations
+
+- Keep the operating system updated.
+- Disable unnecessary network services.
+- Maintain appropriate firewall rules.
+- Perform periodic authorized security assessments.
+- Monitor system logs regularly.
+
+9. Ethical Considerations
+
+All scans were conducted exclusively on a local virtual machine for educational purposes. No external or unauthorized systems were scanned.
+
+10. Conclusion
+
+The basic network scan, service version scan and operating system detection scan were successfully executed. No open ports were detected within the scanned port set, while operating system identification remained inconclusive. This task provided practical knowledge of network security assessment and security documentation.
