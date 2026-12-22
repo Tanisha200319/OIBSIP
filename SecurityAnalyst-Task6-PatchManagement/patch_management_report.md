@@ -118,3 +118,61 @@ Security incidents can reduce customer trust, damage brand reputation, and affec
 
 Source: Federal Trade Commission (FTC), 2019.
 https://www.ftc.gov/legal-library/browse/cases-proceedings/172-3203-equifax-inc
+
+## 4. Patch Management Lifecycle
+
+The patch management lifecycle is a structured process that helps organizations identify, evaluate, deploy, and verify security patches while minimizing business disruption.
+
+### 4.1 Discovery
+
+- Maintain an updated inventory of hardware and software assets.
+- Identify missing patches and security vulnerabilities.
+- Monitor vendor security advisories and vulnerability databases.
+
+### 4.2 Assessment
+
+- Evaluate vulnerability severity using CVSS.
+- Assess the likelihood and business impact of exploitation.
+- Prioritize patches according to organizational risk.
+- Assign remediation responsibilities and deadlines.
+
+### 4.3 Testing
+
+- Test patches in a controlled environment.
+- Check application compatibility and system stability.
+- Prepare backup and rollback procedures.
+- Obtain approval before production deployment.
+
+### 4.4 Deployment
+
+- Deploy approved patches to affected systems.
+- Schedule maintenance windows to minimize disruption.
+- Monitor patch installation and document deployment results.
+
+### 4.5 Verification
+
+- Verify that patches have been successfully installed.
+- Perform follow-up vulnerability assessments.
+- Update the vulnerability register.
+- Maintain remediation evidence for compliance and audits.
+
+### 4.6 Patch Management Lifecycle Diagram
+
+```mermaid
+flowchart TD
+    A[Discovery] --> B[Assessment]
+    B --> C[Testing]
+    C --> D[Deployment]
+    D --> E[Verification]
+    E --> A
+```
+
+### 4.7 GRC Responsibilities
+
+| Phase | GRC Responsibility |
+|---|---|
+| Discovery | Review asset inventory and vulnerability records |
+| Assessment | Evaluate risks and remediation priorities |
+| Testing | Review change approvals and testing evidence |
+| Deployment | Monitor patching deadlines and policy compliance |
+| Verification | Review remediation evidence and audit records |
