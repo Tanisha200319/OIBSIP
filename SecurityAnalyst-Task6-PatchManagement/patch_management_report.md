@@ -65,3 +65,56 @@ GRC Lessons:
 - Establish patching deadlines.
 - Verify successful patch deployment.
 - Maintain audit evidence.
+
+## 3. Consequences of Not Patching
+
+Failure to implement timely security patches can expose organizations to significant operational, financial, and regulatory risks.
+
+### 3.1 Data Breaches
+
+Unpatched vulnerabilities can lead to unauthorized access and exposure of confidential business and customer information.
+
+The 2017 Equifax data breach affected approximately 147 million people.
+
+### 3.2 Ransomware Attacks
+
+Unpatched systems are more vulnerable to ransomware infections, which can result in:
+
+- Loss of access to critical data
+- Business interruptions
+- Financial losses
+- Increased recovery costs
+
+### 3.3 Compliance Violations
+
+Poor patch management may lead to non-compliance with applicable security standards and regulatory requirements.
+
+Relevant frameworks and regulations include:
+
+- ISO/IEC 27001
+- GDPR
+- PCI DSS
+- NIST Cybersecurity Framework
+
+### 3.4 Financial Penalties
+
+Organizations may face regulatory penalties, legal expenses, compensation claims, and recovery costs.
+
+In 2019, Equifax agreed to a settlement of $575 million, potentially reaching $700 million.
+
+### 3.5 Reputational Damage
+
+Security incidents can reduce customer trust, damage brand reputation, and affect future business opportunities.
+
+### 3.6 Business Risk Summary
+
+| Risk | Business Impact | Illustrative Severity |
+|---|---|---|
+| Data breach | Loss of confidential data | Critical |
+| Ransomware | Business disruption | Critical |
+| Non-compliance | Regulatory action | High |
+| Financial loss | Increased expenses | High |
+| Reputation damage | Loss of customer trust | High |
+
+Source: Federal Trade Commission (FTC), 2019.
+https://www.ftc.gov/legal-library/browse/cases-proceedings/172-3203-equifax-inc
