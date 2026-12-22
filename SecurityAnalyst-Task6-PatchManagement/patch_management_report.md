@@ -176,3 +176,48 @@ flowchart TD
 | Testing | Review change approvals and testing evidence |
 | Deployment | Monitor patching deadlines and policy compliance |
 | Verification | Review remediation evidence and audit records |
+
+## 5. Patch Management Best Practices
+
+Organizations should implement a structured and risk-based patch management strategy to reduce security risks and maintain compliance.
+
+### 5.1 Seven-Step Patch Management Checklist
+
+- [ ] Step 1: Maintain an updated inventory of all hardware, software, and critical business assets.
+
+- [ ] Step 2: Establish a formal patch management policy with defined responsibilities and remediation deadlines.
+
+- [ ] Step 3: Regularly monitor security advisories, CVE databases, and vulnerability assessment reports.
+
+- [ ] Step 4: Prioritize patches based on vulnerability severity, exploitation likelihood, and business impact.
+
+- [ ] Step 5: Test patches in a controlled environment and prepare backup and rollback procedures.
+
+- [ ] Step 6: Deploy approved patches within defined timelines and document any exceptions.
+
+- [ ] Step 7: Verify successful patch installation, monitor compliance, and maintain audit evidence.
+
+### 5.2 Recommended Patch Remediation Timelines
+
+| Risk Level | Recommended Timeline | Priority |
+|---|---|---|
+| Critical | Within 24-72 hours | Immediate |
+| High | Within 7 days | High |
+| Medium | Within 30 days | Moderate |
+| Low | Within 90 days | Routine |
+
+Note: These are illustrative internal policy targets. Actual deadlines should depend on organizational risk, regulatory obligations, and system requirements.
+
+### 5.3 Patch Management Compliance Metrics
+
+Patch Compliance Rate (%) = (Compliant Assets / Total In-Scope Assets) x 100
+
+Example:
+
+Total in-scope assets: 100
+Compliant assets: 95
+Non-compliant assets: 5
+
+Patch Compliance Rate = 95%
+
+The remaining 5% of assets require remediation or an approved risk exception.
