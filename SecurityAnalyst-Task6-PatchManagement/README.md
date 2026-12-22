@@ -28,6 +28,26 @@ This project explores patch management from a Governance, Risk and Compliance (G
 - Markdown
 - Security research resources
 
+## Project Deliverables
+
+- [Patch Management Research Report](patch_management_report.md)
+- Real-world cybersecurity case studies
+- Patch management lifecycle
+- Risk assessment and risk register
+- ISO/IEC 27001:2022 control mapping
+- Compliance and audit checklist
+
+## Skills Developed
+
+- Governance, Risk and Compliance (GRC)
+- Vulnerability Management
+- Risk Assessment
+- Security Control Mapping
+- Compliance Monitoring
+- Audit Documentation
+
 ## Project Status
-In Progress
+
+Completed
+
 
