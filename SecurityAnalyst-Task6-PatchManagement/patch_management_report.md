@@ -341,3 +341,48 @@ Impact Scale:
 - Accept: Formally accept residual risk with authorized management approval.
 
 Note: This risk register represents a hypothetical organizational scenario created for educational purposes. Risk scores and classifications are illustrative.
+## 8. ISO/IEC 27001:2022 Control Mapping
+
+ISO/IEC 27001:2022 provides requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS).
+
+Patch management supports information security risk treatment and compliance with relevant security controls.
+
+### 8.1 Annex A Control Mapping
+
+| Control ID | Control Name | Patch Management Application |
+|---|---|---|
+| A.5.1 | Policies for information security | Establish a formal patch management policy |
+| A.5.2 | Information security roles and responsibilities | Assign patch management responsibilities |
+| A.5.9 | Inventory of information and other associated assets | Maintain an updated asset inventory |
+| A.5.31 | Legal, statutory, regulatory and contractual requirements | Identify applicable patching obligations |
+| A.8.8 | Management of technical vulnerabilities | Identify, assess and remediate vulnerabilities |
+| A.8.9 | Configuration management | Maintain secure system configurations |
+| A.8.13 | Information backup | Perform backups before critical updates |
+| A.8.15 | Logging | Maintain relevant patch deployment logs |
+| A.8.32 | Change management | Approve, test and document patch deployment |
+
+### 8.2 Audit Evidence Requirements
+
+A GRC Analyst should review the following evidence:
+
+- Approved patch management policy
+- Updated asset inventory
+- Vulnerability assessment reports
+- Patch deployment records
+- Change approval tickets
+- Patch testing documentation
+- Risk exception approvals
+- Patch compliance reports
+
+### 8.3 Compliance Assessment Checklist
+
+- [ ] Is a formal patch management policy available?
+- [ ] Are patch management responsibilities defined?
+- [ ] Are critical vulnerabilities remediated within approved timelines?
+- [ ] Are patches tested before production deployment?
+- [ ] Are patch exceptions documented and approved?
+- [ ] Is remediation evidence maintained for audits?
+- [ ] Is patch compliance regularly reported to management?
+
+Note: This control mapping is illustrative and does not represent an actual ISO 27001 compliance audit or certification assessment. Control applicability depends on organizational risks and the Statement of Applicability (SoA).
+
