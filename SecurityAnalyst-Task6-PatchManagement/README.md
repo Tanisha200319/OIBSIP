@@ -47,7 +47,6 @@ This project explores patch management from a Governance, Risk and Compliance (G
 - Audit Documentation
 
 ## Project Status
-
 Completed
 
 
