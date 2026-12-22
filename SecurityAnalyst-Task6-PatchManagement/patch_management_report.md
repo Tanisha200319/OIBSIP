@@ -386,3 +386,35 @@ A GRC Analyst should review the following evidence:
 
 Note: This control mapping is illustrative and does not represent an actual ISO 27001 compliance audit or certification assessment. Control applicability depends on organizational risks and the Statement of Applicability (SoA).
 
+## 9. Conclusion
+
+Patch management is an essential component of an organization's cybersecurity and risk management strategy. Timely identification, assessment, testing, deployment, and verification of security patches help reduce vulnerabilities and protect critical business assets.
+
+Real-world incidents such as WannaCry and the Equifax data breach demonstrate the serious consequences of inadequate patch management.
+
+From a Governance, Risk and Compliance (GRC) perspective, organizations should establish formal patch management policies, assign responsibilities, maintain risk registers, monitor compliance metrics, and preserve audit evidence.
+
+A proactive and risk-based patch management strategy helps organizations strengthen their security posture, maintain business continuity, and support regulatory compliance.
+
+## 10. References
+
+1. NIST SP 800-40 Rev. 4 (2022) - Guide to Enterprise Patch Management Planning.
+   https://csrc.nist.gov/pubs/sp/800/40/r4/final
+
+2. CISA - Known Exploited Vulnerabilities Catalog.
+   https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+
+3. Common Vulnerabilities and Exposures (CVE) Program.
+   https://www.cve.org/
+
+4. National Vulnerability Database (NVD).
+   https://nvd.nist.gov/
+
+5. Federal Trade Commission (FTC) - Equifax Data Breach Settlement.
+   https://www.ftc.gov/legal-library/browse/cases-proceedings/172-3203-equifax-inc
+
+6. NIST - Bolstering Government Cybersecurity: Lessons Learned from WannaCry.
+   https://www.nist.gov/speech-testimony/bolstering-government-cybersecurity-lessons-learned-wannacry
+
+7. ISO/IEC 27001:2022 - Information Security Management Systems.
+   https://www.iso.org/standard/27001
