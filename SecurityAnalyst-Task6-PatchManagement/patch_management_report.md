@@ -292,3 +292,52 @@ Mitigation:
 - Track overdue remediation activities.
 - Review compensating controls.
 - Report unresolved risks to management.
+## 7. GRC Risk Register
+
+A risk register is a structured document used to identify, assess, monitor, and manage organizational risks.
+
+### 7.1 Risk Assessment Methodology
+
+Risk Score = Likelihood x Impact
+
+Likelihood Scale:
+1 = Rare
+2 = Unlikely
+3 = Possible
+4 = Likely
+5 = Almost Certain
+
+Impact Scale:
+1 = Insignificant
+2 = Minor
+3 = Moderate
+4 = Major
+5 = Severe
+
+### 7.2 Risk Classification
+
+| Risk Score | Risk Level |
+|---|---|
+| 1-4 | Low |
+| 5-9 | Medium |
+| 10-16 | High |
+| 17-25 | Critical |
+
+### 7.3 Patch Management Risk Register
+
+| Risk ID | Risk Description | Likelihood | Impact | Score | Risk Level | Mitigation | Risk Owner | Status |
+|---|---|---|---|---|---|---|---|---|
+| R001 | Unpatched critical server | 5 | 5 | 25 | Critical | Deploy approved security patch | IT Operations | Open |
+| R002 | Unsupported legacy system | 4 | 5 | 20 | Critical | Upgrade and network segmentation | Infrastructure Team | Open |
+| R003 | Delayed patch deployment | 4 | 4 | 16 | High | Establish remediation deadlines | IT Manager | Open |
+| R004 | Patch compatibility failure | 3 | 4 | 12 | High | Testing and rollback procedures | Change Management | Open |
+| R005 | Missing audit evidence | 3 | 3 | 9 | Medium | Maintain patch deployment records | Compliance Team | Open |
+
+### 7.4 Risk Treatment Strategy
+
+- Mitigate: Reduce risk through security controls.
+- Avoid: Discontinue activities that create unacceptable risks.
+- Transfer: Share certain financial risks through insurance or contractual arrangements.
+- Accept: Formally accept residual risk with authorized management approval.
+
+Note: This risk register represents a hypothetical organizational scenario created for educational purposes. Risk scores and classifications are illustrative.
