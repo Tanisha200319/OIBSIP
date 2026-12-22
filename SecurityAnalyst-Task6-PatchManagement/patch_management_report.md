@@ -221,3 +221,74 @@ Non-compliant assets: 5
 Patch Compliance Rate = 95%
 
 The remaining 5% of assets require remediation or an approved risk exception.
+## 6. Patch Management Challenges and Mitigation Strategies
+
+Organizations face several challenges when implementing an effective patch management strategy.
+
+### 6.1 Legacy Systems
+
+Challenge:
+Older systems may no longer receive security updates from vendors.
+
+Mitigation:
+- Upgrade or replace unsupported systems.
+- Implement network segmentation.
+- Document risk exceptions and compensating controls.
+
+### 6.2 Downtime Concerns
+
+Challenge:
+Installing patches may require system restarts, affecting business operations.
+
+Mitigation:
+- Schedule planned maintenance windows.
+- Coordinate with business stakeholders.
+- Implement phased patch deployment.
+
+### 6.3 Testing Requirements
+
+Challenge:
+Security patches may cause compatibility issues or application failures.
+
+Mitigation:
+- Maintain a separate testing environment.
+- Perform compatibility testing.
+- Prepare backup and rollback procedures.
+
+### 6.4 Limited Resources
+
+Challenge:
+Organizations may lack sufficient staff, budget, or patch management tools.
+
+Mitigation:
+- Automate routine patch management activities.
+- Prioritize critical vulnerabilities.
+- Allocate resources based on business risk.
+
+### 6.5 Lack of Asset Visibility
+
+Challenge:
+Unidentified assets may remain unpatched and expose organizations to security risks.
+
+Mitigation:
+- Maintain an accurate asset inventory.
+- Conduct regular authorized vulnerability assessments.
+- Assign ownership to each asset.
+
+### 6.6 Risk and Mitigation Summary
+
+| Challenge | Potential Risk | Recommended Control |
+|---|---|---|
+| Legacy systems | Unresolved vulnerabilities | System replacement and segmentation |
+| Downtime | Business interruption | Planned maintenance |
+| Testing issues | Application failure | Pre-deployment testing |
+| Limited resources | Delayed remediation | Risk-based prioritization |
+| Lack of visibility | Unmanaged vulnerabilities | Asset inventory |
+
+### 6.7 GRC Responsibilities
+
+- Monitor patch management policy compliance.
+- Review and document risk exceptions.
+- Track overdue remediation activities.
+- Review compensating controls.
+- Report unresolved risks to management.
